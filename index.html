@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pArtY time</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: url('fondo.jpg') no-repeat center center/cover;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        body::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgb(255, 255, 255);
+            z-index: 1;
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 40px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.88);
+            border-radius: 20px;
+        }
+
+        /* IMAGEN MÁS GRANDE */
+        .content img {
+            width: 300px;
+            margin-bottom: 20px;
+            border-radius: 20px;
+        }
+
+        /* TÍTULO ROSA PASTEL */
+        h1 {
+            font-size: 3.2rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #f7a8c9; /* Rosa pastel */
+        }
+
+        /* TEXTO NEGRO */
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #000;
+        }
+
+        .btns {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+
+        .primary {
+            background: #ff2ba5;
+            color: white;
+        }
+
+        .primary:hover {
+            background: #ff0a8c;
+        }
+
+        .secondary {
+            
+            color: rgb(0, 0, 0);
+        }
+
+        .secondary:hover {
+            background: #f1afdb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content">
+
+        <img src="img/party.jpg" alt="Imagen de fiesta">
+
+        <h1>pArtY time</h1>
+
+        <p>
+            Hacemos que tus eventos sean inolvidables con los mejores servicios de catering,
+            meseros profesionales y mesas de dulces espectaculares.
+        </p>
+
+       <div class="btns">
+         <a href="cotizacion.html" class="btn primary">Cotiza tu Evento</a>
+         <a href="services.html" class="btn secondary">Ver Servicios</a>
+       </div>
+
+
+    </div>
+
+</body>
+</html>
